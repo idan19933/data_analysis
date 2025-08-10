@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Env/secrets
+.env
+*.key
+*.pem
+classified/
+classified_data/
+secret_data.txt
+
+# Temp / logs
+temp_files/
+*.tmp
+*.log
